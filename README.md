@@ -21,7 +21,7 @@ Full-stack developer based in Phnom Penh, Cambodia. I build TypeScript web appli
 
 ### Stack
 
-- **Daily drivers:** TypeScript, React, Next.js, Tailwind CSS, tRPC, Convex, Neon (PostgreSQL), Vercel, Zed
+- **Daily drivers:** TypeScript, React, Next.js, Laravel, Tailwind CSS, tRPC, Convex, Neon (PostgreSQL), Vercel, Zed
 - **Frontend:** Vue, Remix, React Router, Vite, QML
 - **Backend & Data:** Node.js, Python, FastAPI, PHP, Laravel, Prisma, PostgreSQL, MySQL
-- **Tooling & Systems:** Linux, Hyprland, Docker, Git, Bash, PowerShell, Figma
+- **Tooling & Systems:** Omarchy, Linux, Hyprland, Docker, Git, Bash, PowerShell
